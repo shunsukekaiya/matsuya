@@ -4,7 +4,19 @@ export function Hero() {
   return (
     <section className="relative flex h-[100svh] min-h-[560px] w-full items-end sm:items-center">
       <div className="absolute inset-0">
-        <PlaceholderImage alt="菓匠松屋の店先" label="メインビジュアル準備中" />
+        <video
+          className="h-full w-full object-cover motion-reduce:hidden"
+          autoPlay
+          muted
+          loop
+          playsInline
+          preload="auto"
+        >
+          <source src="/videos/hero.mp4" type="video/mp4" />
+        </video>
+        <div className="hidden h-full w-full motion-reduce:block">
+          <PlaceholderImage alt="菓匠松屋の店先" label="メインビジュアル準備中" />
+        </div>
         <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/10 to-black/0" />
       </div>
       <div className="relative z-10 w-full px-6 pb-14 sm:px-12 sm:pb-0">
